@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f6f0">
+  <meta name="description" content="Discover beautiful plants and local nurseries with PlantPal.">
+  <title>PlantPal — Bring nature closer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">A little more green, a lot more good. <a href="#shop">Explore the collection <span aria-hidden="true">→</span></a></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="PlantPal home">
+      <span class="brand-mark" aria-hidden="true">✳</span><span>plant<span class="brand-light">pal</span></span>
+    </a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#home">Home</a><a href="#shop">Shop plants</a><a href="#nurseries">Nurseries</a><a href="#doctor">Plant doctor</a><a href="#orders">My orders</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button search-open" aria-label="Search">⌕</button>
+      <a class="header-login" href="#login">Log in</a>
+      <a class="button button-small button-dark" href="#register">Join PlantPal</a>
+      <a class="cart-link" href="#cart" aria-label="Shopping cart">Bag <span class="cart-count">0</span></a>
+    </div>
+  </header>
+  <div class="search-panel" hidden>
+    <form class="global-search">
+      <label class="sr-only" for="global-search-input">Search plants and nurseries</label>
+      <input id="global-search-input" type="search" placeholder="Search plants, nurseries...">
+      <button class="button button-dark" type="submit">Search</button>
+    </form>
+  </div>
+  <main id="app" tabindex="-1"></main>
+  <div id="toast-region" class="toast-region" aria-live="polite" aria-atomic="true"></div>
+  <footer class="site-footer">
+    <div class="footer-main">
+      <div class="footer-brand">
+        <a class="brand brand-inverse" href="#home"><span class="brand-mark">✳</span><span>plant<span class="brand-light">pal</span></span></a>
+        <p>Good things grow here.<br>Bringing people and plants closer, one leafy friend at a time.</p>
+        <div class="social-links"><a href="#home" aria-label="Instagram">ig</a><a href="#home" aria-label="Pinterest">p</a><a href="#home" aria-label="Facebook">f</a></div>
+      </div>
+      <div><h3>Explore</h3><a href="#shop">Shop plants</a><a href="#nurseries">Find a nursery</a><a href="#doctor">Plant doctor</a></div>
+      <div><h3>Help & info</h3><a href="#orders">Your orders</a><a href="#register">Become a partner</a><a href="mailto:hello@plantpal.example">Contact us</a></div>
+      <div class="footer-newsletter"><h3>A greener inbox</h3><p>Plant care tips, new arrivals, and little bits of joy.</p><form class="newsletter-form"><label class="sr-only" for="newsletter-email">Your email</label><input id="newsletter-email" type="email" placeholder="Your email address" required><button aria-label="Subscribe">→</button></form></div>
+    </div>
+    <div class="footer-bottom"><span>© 2025 PlantPal. Made for plant people.</span><span>Thoughtfully grown, locally loved.</span></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
